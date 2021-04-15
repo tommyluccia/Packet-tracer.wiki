@@ -10,4 +10,4 @@
 
 [Packet tracer](https://www.netacad.com/courses/packet-tracer)
 
-![LOGO](urly.it/3cd0x)
+[LOGO](https://lh3.googleusercontent.com/proxy/Kk-cV9g8Yuamgk4i0BAxBMNdojasMKTaoobbT2OUa_Gplo41JdOz0faRIl5MFKhT5UVGm_tRrV53He6V5rHY7r4qAG_hah7VGnlnZdc0eOPtp6KZv8V4lwcLoVu2MmKKzhYfYZFkRspbJsOmOnb4KJCe-_0)
